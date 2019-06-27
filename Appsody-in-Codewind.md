@@ -1,6 +1,3 @@
-
-# Appsody in Codewind
-
 Support for [Appsody](https://appsody.dev) projects is available as an extension to Codewind.
 
 ## Getting the Appsody Extension
