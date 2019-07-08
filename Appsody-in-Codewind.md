@@ -1,1 +1,1 @@
-See the [README.md](../../README.md)
+See the [README.md](https://github.com/kabanero-io/appsodyExtension/blob/master/README.md)
